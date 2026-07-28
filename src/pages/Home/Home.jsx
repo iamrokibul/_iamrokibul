@@ -37,7 +37,7 @@ const Home = () => {
             <div className="lg:space-y-5 md:space-y-4 space-y-2 border border-[#222222] p-6 rounded-lg bg-gradient-to-r from-[#202020]">
                 <h3 className="text-xl tracking-widest">Nice to meet you!</h3>
                 <h1 className="lg:text-5xl md:text-4xl text-[1.3rem] font-bold tracking-wider uppercase">I am <span className="bg-gradient-to-r from-[#00d8ff] to-[#006eff] bg-clip-text text-transparent">{text}<Cursor cursorStyle="|" /></span></h1>
-                <p className="lg:w-3/4 md:2/6 w-full text-justify text-gray-200">Front-End Developer with 5+ years of experience in HTML, CSS, JavaScript, and 1+ year in React.js. Expert in building responsive landing pages and dynamic websites, both independently and in teams.</p>
+                <p className="lg:w-3/4 md:2/6 w-full text-justify text-gray-200">Front-End Developer with 7+ years of experience in WordPress and Shopify, specializing in eCommerce website design, customization, maintenance, and performance optimization. Skilled in JavaScript with 1+ year of hands-on experience in React.js, building responsive, high-performance websites and landing pages for businesses and online stores.</p>
                 {/* CV Download Button */}
                 <div>
                     <Link className="inline-block"  to='' ><button onClick={downloadFile} className='mt-3 lg:mt-0 flex items-center gap-3 border hover:text-[#00d8ff] duration-200 rounded-sm bg-gradient-to-r from-[#555555] hover:border-[#00d8ff] border-[#555] uppercase py-3 lg:px-7 md:px-7 px-5 text-sm lg:text-base md:text-base tracking-wider'>Download resume <BsDownload></BsDownload></button></Link>
